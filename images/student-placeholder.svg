@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#222222"/>
+  <circle cx="150" cy="112" r="46" fill="#444444"/>
+  <path d="M68 260c0-45 37-82 82-82s82 37 82 82" fill="#444444"/>
+  <text x="150" y="285" font-family="Arial, sans-serif" font-size="14" fill="#aaaaaa" text-anchor="middle">
+    Фото студента (вставить своё)
+  </text>
+</svg>

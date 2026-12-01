@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Адаптивность: ширина области просмотра равна ширине экрана устройства -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Главная — Аренда премиальных машин</title>
+    <meta
+      name="description"
+      content="Адаптивный учебный сайт проката премиальных автомобилей с каталогом, формой заказа и страницей образовательной программы."
+    />
+    <meta property="og:title" content="Главная — Аренда премиальных машин" />
+    <meta
+      property="og:description"
+      content="Адаптивный учебный сайт проката премиальных автомобилей с каталогом, формой заказа и страницей образовательной программы."
+    />
+    <meta property="og:type" content="website" />
+    <!-- Подключаем общий файл стилей из папки css -->
+    <link rel="stylesheet" href="./css/my.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- ЕДИНАЯ ШАПКА И НАВИГАЦИЯ ДЛЯ ВСЕХ СТРАНИЦ -->
+      <header class="card-box">
+        <p class="site-subtitle">Автосалон в Санкт-Петербурге</p>
+        <p class="site-title">Аренда премиальных машин</p>
+
+        <!-- Класс "active" и aria-current="page" выделяют текущую страницу -->
+        <nav aria-label="Основная навигация">
+          <ul class="nav-list">
+            <li><a class="nav-link active" aria-current="page" href="./index.html">Главная</a></li>
+            <li><a class="nav-link" href="./about.html">О нас</a></li>
+            <li><a class="nav-link" href="./rules.html">Условия аренды</a></li>
+            <li><a class="nav-link" href="./catalog.html">Каталог</a></li>
+            <li><a class="nav-link" href="./order.html">Заказать</a></li>
+            <li><a class="nav-link" href="./program.html">Я и моя программа</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- УНИКАЛЬНОЕ СОДЕРЖАНИЕ ГЛАВНОЙ СТРАНИЦЫ -->
+      <main class="card-box" id="top_of_page">
+        <h1>Добро пожаловать в прокат премиальных автомобилей</h1>
+
+        <!-- Внутристраничная навигация по закладкам (#id) -->
+        <nav aria-label="Навигация по разделам главной страницы" class="bookmarks-bar">
+          <a href="#section_1">Раздел 1. Особенности автопарка</a>
+          <a href="#section_2">Раздел 2. Классы автомобилей</a>
+        </nav>
+
+        <img
+          src="./images/mainphoto.jpg"
+          alt="Премиальный автомобиль из нашего автопарка"
+          class="hero-image"
+        />
+
+        <!-- Раздел 1 -->
+        <section id="section_1" class="section-block">
+          <h2>Раздел 1. Особенности нашего автопарка</h2>
+          <p>
+            Мы предлагаем аренду спортивных и представительских автомобилей в
+            Санкт-Петербурге без скрытых доплат. Все машины проходят регулярное
+            техническое обслуживание и застрахованы по КАСКО.
+          </p>
+          <ul>
+            <li>
+              <strong>Эксклюзив:</strong> редкие заводские комплектации и
+              официальные дилерские версии.
+            </li>
+            <li>
+              <strong>Мощность и динамика:</strong> спортивные купе и маслкары
+              мощностью от 450 до 800+ л.с.
+            </li>
+            <li>
+              <strong>Быстрая подача:</strong> доставка автомобиля к адресу
+              клиента или выдача в салоне.
+            </li>
+          </ul>
+          <p><a href="#top_of_page">К началу страницы</a></p>
+        </section>
+
+        <!-- Раздел 2 -->
+        <section id="section_2" class="section-block">
+          <h2>Раздел 2. Классы автомобилей и оформление</h2>
+          <p>
+            В каталоге представлены как итальянские и немецкие спорткары (Ferrari,
+            Lamborghini, Porsche, Mercedes-AMG), так и американские маслкары
+            (Dodge Challenger, Ford Shelby). Вы можете посмотреть список моделей или
+            сразу перейти к форме бронирования.
+          </p>
+          <p>
+            <a href="./catalog.html" class="btn-primary">Открыть каталог</a>
+          </p>
+          <p><a href="#top_of_page">К началу страницы</a></p>
+        </section>
+      </main>
+
+      <!-- ЕДИНЫЙ ПОДВАЛ САЙТА -->
+      <footer class="card-box">
+        <div class="footer-content">
+          <span>Аренда премиальных машин · Учебный проект (НИУ ВШЭ — Санкт-Петербург)</span>
+          <div class="footer-links">
+            <a href="https://www.svrentcar.ru" target="_blank" rel="noopener noreferrer">
+              Наши партнёры
+            </a>
+            <a href="#top_of_page">К началу страницы</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

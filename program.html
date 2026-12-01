@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Я и моя образовательная программа — Аналитика в экономике</title>
+    <link rel="stylesheet" href="./css/my.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- ЕДИНАЯ ШАПКА И НАВИГАЦИЯ -->
+      <header class="card-box">
+        <p class="site-subtitle">Автосалон в Санкт-Петербурге</p>
+        <p class="site-title">Аренда премиальных машин</p>
+        <nav aria-label="Основная навигация">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="./index.html">Главная</a></li>
+            <li><a class="nav-link" href="./about.html">О нас</a></li>
+            <li><a class="nav-link" href="./rules.html">Условия аренды</a></li>
+            <li><a class="nav-link" href="./catalog.html">Каталог</a></li>
+            <li><a class="nav-link" href="./order.html">Заказать</a></li>
+            <li>
+              <a class="nav-link active" aria-current="page" href="./program.html">
+                Я и моя программа
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- СОДЕРЖАНИЕ СТРАНИЦЫ О СТУДЕНТЕ И ПРОГРАММЕ -->
+      <main class="card-box" id="top_of_page">
+        <h1>Я и моя образовательная программа</h1>
+
+        <!-- Данные в эти теги подставляет скрипт js/program.js из файла data/program.json -->
+        <section class="section-block">
+          <p id="program-university" class="site-subtitle"></p>
+          <h2 id="program-title">Загрузка...</h2>
+          <p id="program-description"></p>
+          <p id="program-details"></p>
+          <p>
+            <a id="programUrl" href="https://spb.hse.ru/ba/economics/" target="_blank" rel="noopener noreferrer">
+              Перейти на сайт образовательной программы
+            </a>
+          </p>
+        </section>
+
+        <section class="section-block">
+          <h2>Студент и руководство программы</h2>
+          <p class="caption-text">
+            Своё фото и данные можно подставить в файле <code>./data/program.json</code>.
+          </p>
+
+          <!-- Сюда скрипт js/program.js вставит карточки студента, руководителя и менеджера -->
+          <div id="people-list"></div>
+        </section>
+
+        <p><a href="#top_of_page">К началу страницы</a></p>
+      </main>
+
+      <!-- ЕДИНЫЙ ПОДВАЛ САЙТА -->
+      <footer class="card-box">
+        <div class="footer-content">
+          <span>Аренда премиальных машин · Учебный проект (НИУ ВШЭ — Санкт-Петербург)</span>
+          <div class="footer-links">
+            <a href="https://www.svrentcar.ru" target="_blank" rel="noopener noreferrer">
+              Наши партнёры
+            </a>
+            <a href="#top_of_page">К началу страницы</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Подключаем скрипт, который считывает ./data/program.json -->
+    <script src="./js/program.js" defer></script>
+  </body>
+</html>

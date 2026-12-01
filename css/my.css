@@ -1,0 +1,385 @@
+/* Общие настройки страницы: тёмная тема в стиле первой контрольной работы */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth; /* Плавный переход по закладкам (#section_1, #top_of_page) */
+}
+
+body {
+  margin: 0;
+  background-color: #0d0d0f; /* Тёмный фон сайта */
+  color: #f4f4f5; /* Светлый текст */
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.55;
+}
+
+/* Оформление всех ссылок */
+a {
+  color: #7cc4ff;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #ffffff;
+}
+
+/* Главный контейнер с адаптивной шириной */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* Блоки-карточки для шапки, меню, основного контента и подвала */
+.card-box {
+  background-color: #16161a;
+  border: 1px solid #2e2e36;
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+/* Заголовки и тексты в шапке */
+.site-subtitle {
+  margin: 0 0 4px 0;
+  font-size: 13px;
+  color: #a1a1aa;
+}
+
+.site-title {
+  margin: 0 0 14px 0;
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* Единая навигация на flex (переносится на узких экранах) */
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-link {
+  display: inline-block;
+  padding: 8px 14px;
+  background-color: #1f1f25;
+  border: 1px solid #35353f;
+  border-radius: 4px;
+  color: #d4d4d8;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.nav-link:hover {
+  background-color: #2b2b33;
+  color: #ffffff;
+}
+
+/* Выделение текущей открытой страницы в навигации */
+.nav-link.active {
+  background-color: #2563eb;
+  border-color: #3b82f6;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Панель закладок внутри информационных страниц (Раздел 1, Раздел 2...) */
+.bookmarks-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 12px 16px;
+  margin: 16px 0 24px 0;
+  background-color: #1f1f25;
+  border: 1px solid #2e2e36;
+  border-radius: 4px;
+}
+
+/* Разделитель между разделами страницы */
+.section-block {
+  margin-bottom: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #2e2e36;
+}
+
+.section-block:last-of-type {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+/* Изображения на информационных страницах */
+.hero-image {
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid #2e2e36;
+  margin-bottom: 20px;
+}
+
+.content-image {
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  border-radius: 4px;
+  border: 1px solid #2e2e36;
+  margin-top: 12px;
+}
+
+.caption-text {
+  font-size: 13px;
+  color: #a1a1aa;
+  margin-top: 6px;
+}
+
+/* Таблица тарифов (замена устаревших HTML-атрибутов border="1" и width="600") */
+.cars-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  background-color: #1b1b20;
+}
+
+.cars-table th,
+.cars-table td {
+  border: 1px solid #35353f;
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.cars-table th {
+  background-color: #23232a;
+  color: #ffffff;
+}
+
+.table-thumb {
+  width: 110px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+}
+
+/* Сетка повторяющихся карточек каталога (#node_for_insert) */
+#node_for_insert {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+}
+
+.catalog-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: calc(33.333% - 11px);
+  min-width: 240px;
+  background-color: #1c1c22;
+  border: 1px solid #35353f;
+  border-radius: 6px;
+  padding: 14px;
+}
+
+.catalog-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.catalog-card h3 {
+  margin: 0 0 6px 0;
+  font-size: 17px;
+  color: #ffffff;
+}
+
+.catalog-card p {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+  color: #d4d4d8;
+}
+
+.price-text {
+  color: #7cc4ff;
+  font-weight: bold;
+}
+
+.order-row {
+  padding-top: 10px;
+  border-top: 1px solid #2e2e36;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 14px;
+}
+
+/* Сетка карточек участников образовательной программы (#people-list) */
+#people-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.person-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: calc(33.333% - 11px);
+  min-width: 250px;
+  background-color: #1c1c22;
+  border: 1px solid #35353f;
+  border-radius: 6px;
+  padding: 14px;
+}
+
+.person-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.person-role {
+  font-size: 12px;
+  color: #a1a1aa;
+  margin: 0 0 4px 0;
+}
+
+.person-name {
+  font-size: 17px;
+  color: #ffffff;
+  margin: 0 0 8px 0;
+}
+
+.person-note {
+  font-size: 14px;
+  color: #d4d4d8;
+  margin: 0 0 12px 0;
+}
+
+.person-links {
+  padding-top: 10px;
+  border-top: 1px solid #2e2e36;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+
+/* Элементы формы заказа */
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.form-control {
+  width: 100%;
+  max-width: 460px;
+  padding: 8px 10px;
+  background-color: #0d0d0f;
+  border: 1px solid #3f3f4a;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.amount-input {
+  width: 70px;
+  padding: 6px 8px;
+  background-color: #0d0d0f;
+  border: 1px solid #3f3f4a;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 15px;
+}
+
+.btn-primary {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
+
+/* Подвал сайта */
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: #a1a1aa;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* Адаптация под планшеты (до 900px) */
+@media (max-width: 900px) {
+  .catalog-card,
+  .person-card {
+    width: calc(50% - 8px);
+  }
+}
+
+/* Адаптация под смартфоны (до 600px) */
+@media (max-width: 600px) {
+  .container {
+    padding: 8px;
+  }
+
+  .card-box {
+    padding: 14px;
+  }
+
+  .catalog-card,
+  .person-card {
+    width: 100%;
+  }
+
+  .cars-table {
+    display: block;
+    overflow-x: auto; /* Чтобы таблица прокручивалась на узком экране и не ломала страницу */
+  }
+}

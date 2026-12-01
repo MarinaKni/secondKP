@@ -1,0 +1,6 @@
+{
+  "name": "Аренда премиальных машин — Автосалон",
+  "description": "Адаптивный учебный сайт проката премиальных автомобилей с каталогом, формой заказа и страницей образовательной программы.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

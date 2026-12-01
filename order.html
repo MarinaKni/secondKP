@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Заказать — Аренда премиальных машин</title>
+    <link rel="stylesheet" href="./css/my.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- ЕДИНАЯ ШАПКА И НАВИГАЦИЯ -->
+      <header class="card-box">
+        <p class="site-subtitle">Автосалон в Санкт-Петербурге</p>
+        <p class="site-title">Аренда премиальных машин</p>
+        <nav aria-label="Основная навигация">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="./index.html">Главная</a></li>
+            <li><a class="nav-link" href="./about.html">О нас</a></li>
+            <li><a class="nav-link" href="./rules.html">Условия аренды</a></li>
+            <li><a class="nav-link" href="./catalog.html">Каталог</a></li>
+            <li><a class="nav-link active" aria-current="page" href="./order.html">Заказать</a></li>
+            <li><a class="nav-link" href="./program.html">Я и моя программа</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- СОДЕРЖАНИЕ СТРАНИЦЫ «ЗАКАЗАТЬ» -->
+      <main class="card-box" id="top_of_page">
+        <h1>Оформление заказа автомобиля</h1>
+        <p>
+          Все поля заполнены непустыми значениями по умолчанию, чтобы при отправке
+          на удалённый сервер передавались реальные параметры.
+        </p>
+
+        <!-- Форма отправляет данные методом GET в новой вкладке -->
+        <form action="https://www.bing.com/search" method="GET" target="_blank" id="OrderForm" name="OrderForm">
+          <!-- Скрытое поле для корректного поиска на сервере -->
+          <input type="hidden" name="q" value="аренда премиальных машин заказ" />
+
+          <!-- Поле type="text": имя заказчика -->
+          <div class="form-group">
+            <label for="client_name" class="form-label">Ваше имя:</label>
+            <input
+              id="client_name"
+              type="text"
+              name="client_name"
+              value="Марина"
+              required
+              class="form-control"
+            />
+          </div>
+
+          <!-- Поле type="text": телефон для связи -->
+          <div class="form-group">
+            <label for="phone" class="form-label">Контактный телефон:</label>
+            <input
+              id="phone"
+              type="text"
+              name="phone"
+              value="+7 (911) 123-33-67"
+              required
+              class="form-control"
+            />
+          </div>
+
+          <!-- Поле type="number": количество суток аренды -->
+          <div class="form-group">
+            <label for="days_count" class="form-label">Количество дней аренды:</label>
+            <input
+              id="days_count"
+              type="number"
+              name="days_count"
+              value="3"
+              min="1"
+              max="60"
+              required
+              class="form-control"
+            />
+          </div>
+
+          <!-- Переключатели type="radio": выбор класса автомобиля (один отмечен по умолчанию) -->
+          <div class="form-group">
+            <span class="form-label">Класс автомобиля:</span>
+            <div class="radio-group">
+              <label><input type="radio" name="car_class" value="sport" checked /> Спорткар</label>
+              <label><input type="radio" name="car_class" value="muscle" /> Маслкар</label>
+              <label><input type="radio" name="car_class" value="coupe" /> Премиум-купе</label>
+            </div>
+          </div>
+
+          <!-- Выпадающий список моделей -->
+          <div class="form-group">
+            <label for="car_model" class="form-label">Модель автомобиля:</label>
+            <select id="car_model" name="car_model" class="form-control">
+              <option value="Ferrari 488 GTB" selected>Ferrari 488 GTB</option>
+              <option value="Lamborghini Huracan">Lamborghini Huracan</option>
+              <option value="Porsche 911 Carrera">Porsche 911 Carrera</option>
+              <option value="Dodge Challenger SRT Black Ghost">Dodge Challenger SRT Black Ghost</option>
+              <option value="Ford Mustang Shelby GT500">Ford Mustang Shelby GT500</option>
+              <option value="Mercedes-AMG GT">Mercedes-AMG GT</option>
+            </select>
+          </div>
+
+          <!-- Дата начала аренды -->
+          <div class="form-group">
+            <label for="start_date" class="form-label">Дата начала аренды:</label>
+            <input
+              id="start_date"
+              type="date"
+              name="start_date"
+              value="2026-12-01"
+              class="form-control"
+            />
+          </div>
+
+          <!-- Флажок дополнительной услуги -->
+          <div class="form-group">
+            <label>
+              <input type="checkbox" name="extra_delivery" value="yes" checked />
+              Требуется доставка автомобиля по адресу в Санкт-Петербурге
+            </label>
+          </div>
+
+          <button type="submit" class="btn-primary">Отправить заказ</button>
+        </form>
+
+        <p><a href="#top_of_page">К началу страницы</a></p>
+      </main>
+
+      <!-- ЕДИНЫЙ ПОДВАЛ САЙТА -->
+      <footer class="card-box">
+        <div class="footer-content">
+          <span>Аренда премиальных машин · Учебный проект (НИУ ВШЭ — Санкт-Петербург)</span>
+          <div class="footer-links">
+            <a href="https://www.svrentcar.ru" target="_blank" rel="noopener noreferrer">
+              Наши партнёры
+            </a>
+            <a href="#top_of_page">К началу страницы</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

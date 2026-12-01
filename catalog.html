@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог — Аренда премиальных машин</title>
+    <link rel="stylesheet" href="./css/my.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- ЕДИНАЯ ШАПКА И НАВИГАЦИЯ -->
+      <header class="card-box">
+        <p class="site-subtitle">Автосалон в Санкт-Петербурге</p>
+        <p class="site-title">Аренда премиальных машин</p>
+        <nav aria-label="Основная навигация">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="./index.html">Главная</a></li>
+            <li><a class="nav-link" href="./about.html">О нас</a></li>
+            <li><a class="nav-link" href="./rules.html">Условия аренды</a></li>
+            <li><a class="nav-link active" aria-current="page" href="./catalog.html">Каталог</a></li>
+            <li><a class="nav-link" href="./order.html">Заказать</a></li>
+            <li><a class="nav-link" href="./program.html">Я и моя программа</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- СОДЕРЖАНИЕ СТРАНИЦЫ «КАТАЛОГ» -->
+      <main class="card-box" id="top_of_page">
+        <h1>Каталог автопарка</h1>
+        <p>
+          Список из 8 автомобилей загружается из файла <code>./data/cars.json</code>.
+          Выберите количество суток аренды для нужных моделей и отправьте заявку.
+        </p>
+
+        <!-- Форма отправляет параметры q, vendor_code и amount методом GET на удалённый сервер -->
+        <form action="https://www.bing.com/search" method="GET" target="_blank" id="UserEnter" name="UserEnter">
+          <input type="hidden" name="q" value="аренда премиальных машин каталог" />
+
+          <!-- Сюда скрипт js/catalog.js вставляет карточки автомобилей -->
+          <ul id="node_for_insert"></ul>
+
+          <button type="submit" class="btn-primary">Отправить заявку</button>
+        </form>
+
+        <p><a href="#top_of_page">К началу страницы</a></p>
+      </main>
+
+      <!-- ЕДИНЫЙ ПОДВАЛ САЙТА -->
+      <footer class="card-box">
+        <div class="footer-content">
+          <span>Аренда премиальных машин · Учебный проект (НИУ ВШЭ — Санкт-Петербург)</span>
+          <div class="footer-links">
+            <a href="https://www.svrentcar.ru" target="_blank" rel="noopener noreferrer">
+              Наши партнёры
+            </a>
+            <a href="#top_of_page">К началу страницы</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Подключаем скрипт каталога: defer запускает его после разбора HTML -->
+    <script src="./js/catalog.js" defer></script>
+  </body>
+</html>

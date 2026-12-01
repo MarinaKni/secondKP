@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1",
+    "title": "Ferrari 488 GTB",
+    "vendor_code": "CAR-FER-488",
+    "description": "Двигатель 3.9 л V8 битурбо, 670 л.с., задний привод",
+    "price": 50000,
+    "img": "./images/ferra.png"
+  },
+  {
+    "id": "2",
+    "title": "Lamborghini Huracan",
+    "vendor_code": "CAR-LAM-HUR",
+    "description": "Атмосферный 5.2 л V10, 610 л.с., полный привод",
+    "price": 55000,
+    "img": "./images/lamb.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Porsche 911 Carrera",
+    "vendor_code": "CAR-POR-911",
+    "description": "Оппозитный 3.0 л, 450 л.с., робот PDK",
+    "price": 47000,
+    "img": "./images/porsche.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Dodge Challenger SRT Black Ghost",
+    "vendor_code": "CAR-DOD-SRT",
+    "description": "Лимитированный маслкар 6.2 л V8, 807 л.с.",
+    "price": 15900,
+    "img": "./images/popular.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Ford Mustang Shelby GT500",
+    "vendor_code": "CAR-FRD-SHL",
+    "description": "Компрессорный 5.2 л V8, 760 л.с., трековая настройка",
+    "price": 79500,
+    "img": "./images/shelby.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Mercedes-AMG GT",
+    "vendor_code": "CAR-AMG-GT",
+    "description": "Мотор 4.0 л V8 битурбо, 585 л.с., купе премиум-класса",
+    "price": 69800,
+    "img": "./images/mercedes.png"
+  },
+  {
+    "id": "7",
+    "title": "Dodge Challenger R/T Scat Pack",
+    "vendor_code": "CAR-DOD-RT",
+    "description": "Классический американский купе 6.4 л HEMI, 485 л.с.",
+    "price": 18500,
+    "img": "./images/dodge.jpg"
+  },
+  {
+    "id": "8",
+    "title": "Mercedes-AMG C63 Coupe",
+    "vendor_code": "CAR-AMG-C63",
+    "description": "Спортивное купе V8 битурбо, 510 л.с., пакет Night",
+    "price": 42000,
+    "img": "./images/mercedesback.jpg"
+  }
+]

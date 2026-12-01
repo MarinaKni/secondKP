@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Условия аренды — Аренда премиальных машин</title>
+    <link rel="stylesheet" href="./css/my.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- ЕДИНАЯ ШАПКА И НАВИГАЦИЯ -->
+      <header class="card-box">
+        <p class="site-subtitle">Автосалон в Санкт-Петербурге</p>
+        <p class="site-title">Аренда премиальных машин</p>
+        <nav aria-label="Основная навигация">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="./index.html">Главная</a></li>
+            <li><a class="nav-link" href="./about.html">О нас</a></li>
+            <li>
+              <a class="nav-link active" aria-current="page" href="./rules.html">
+                Условия аренды
+              </a>
+            </li>
+            <li><a class="nav-link" href="./catalog.html">Каталог</a></li>
+            <li><a class="nav-link" href="./order.html">Заказать</a></li>
+            <li><a class="nav-link" href="./program.html">Я и моя программа</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- СОДЕРЖАНИЕ СТРАНИЦЫ «УСЛОВИЯ АРЕНДЫ» -->
+      <main class="card-box" id="top_of_page">
+        <h1>Условия аренды и тарифы</h1>
+
+        <!-- Внутристраничная навигация по закладкам -->
+        <nav aria-label="Навигация по странице Условия аренды" class="bookmarks-bar">
+          <a href="#section_1">Раздел 1. Правила аренды</a>
+          <a href="#section_2">Раздел 2. Таблица автомобилей и тарифов</a>
+        </nav>
+
+        <!-- Раздел 1 -->
+        <section id="section_1" class="section-block">
+          <h2>Раздел 1. Основные правила аренды</h2>
+          <ul>
+            <li>Минимальный срок аренды: 1 сутки</li>
+            <li>Минимальный возраст водителя: 18 лет</li>
+            <li>Требуемый стаж вождения: от 2 лет</li>
+            <li>Включённый пробег: 250 км в сутки</li>
+            <li>Доплата за перепробег сверх лимита: 70 руб./км</li>
+            <li>Рекомендуемое ограничение скорости: 150 км/ч</li>
+            <li>Возвратный залог: 80 000 руб.</li>
+          </ul>
+          <p><a href="#top_of_page">К началу страницы</a></p>
+        </section>
+
+        <!-- Раздел 2 -->
+        <section id="section_2" class="section-block">
+          <h2>Раздел 2. Сравнительная таблица тарифов</h2>
+          <!-- Таблица оформлена через CSS-класс .cars-table без устаревших атрибутов border и width -->
+          <table class="cars-table">
+            <thead>
+              <tr>
+                <th>Модель</th>
+                <th>Фото</th>
+                <th>Цена за сутки</th>
+                <th>Официальный сайт марки</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Ferrari 488</td>
+                <td><img src="./images/ferra.png" alt="Ferrari 488" class="table-thumb" /></td>
+                <td>50 000 ₽</td>
+                <td>
+                  <a href="https://www.ferrari.com" target="_blank" rel="noopener noreferrer">
+                    ferrari.com
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td>Lamborghini Huracán</td>
+                <td><img src="./images/lamb.jpg" alt="Lamborghini Huracán" class="table-thumb" /></td>
+                <td>55 000 ₽</td>
+                <td>
+                  <a href="https://www.lamborghini.com" target="_blank" rel="noopener noreferrer">
+                    lamborghini.com
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td>Porsche 911</td>
+                <td><img src="./images/porsche.jpg" alt="Porsche 911" class="table-thumb" /></td>
+                <td>47 000 ₽</td>
+                <td>
+                  <a href="https://www.porsche.com" target="_blank" rel="noopener noreferrer">
+                    porsche.com
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td>Dodge Challenger</td>
+                <td><img src="./images/dodge.jpg" alt="Dodge Challenger" class="table-thumb" /></td>
+                <td>15 900 ₽</td>
+                <td>
+                  <a href="https://www.dodge.com" target="_blank" rel="noopener noreferrer">
+                    dodge.com
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td>Ford Shelby</td>
+                <td><img src="./images/shelby.jpg" alt="Ford Shelby" class="table-thumb" /></td>
+                <td>79 500 ₽</td>
+                <td>
+                  <a href="https://www.ford.com" target="_blank" rel="noopener noreferrer">
+                    ford.com
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td>Mercedes-AMG</td>
+                <td><img src="./images/mercedes.png" alt="Mercedes-AMG" class="table-thumb" /></td>
+                <td>69 800 ₽</td>
+                <td>
+                  <a href="https://www.mercedes-benz.com" target="_blank" rel="noopener noreferrer">
+                    mercedes-benz.com
+                  </a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <p><a href="#top_of_page">К началу страницы</a></p>
+        </section>
+      </main>
+
+      <!-- ЕДИНЫЙ ПОДВАЛ САЙТА -->
+      <footer class="card-box">
+        <div class="footer-content">
+          <span>Аренда премиальных машин · Учебный проект (НИУ ВШЭ — Санкт-Петербург)</span>
+          <div class="footer-links">
+            <a href="https://www.svrentcar.ru" target="_blank" rel="noopener noreferrer">
+              Наши партнёры
+            </a>
+            <a href="#top_of_page">К началу страницы</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

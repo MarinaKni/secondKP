@@ -1,21 +1,19 @@
-/* Общие настройки страницы: тёмная тема в стиле первой контрольной работы */
 * {
   box-sizing: border-box;
 }
 
 html {
-  scroll-behavior: smooth; /* Плавный переход по закладкам (#section_1, #top_of_page) */
+  scroll-behavior: smooth;
 }
 
 body {
   margin: 0;
-  background-color: #0d0d0f; /* Тёмный фон сайта */
-  color: #f4f4f5; /* Светлый текст */
+  background-color: #0d0d0f; 
+  color: #f4f4f5;
   font-family: Arial, Helvetica, sans-serif;
   line-height: 1.55;
 }
 
-/* Оформление всех ссылок */
 a {
   color: #7cc4ff;
   text-decoration: underline;
@@ -25,14 +23,12 @@ a:hover {
   color: #ffffff;
 }
 
-/* Главный контейнер с адаптивной шириной */
 .container {
   max-width: 1100px;
   margin: 0 auto;
   padding: 16px;
 }
 
-/* Блоки-карточки для шапки, меню, основного контента и подвала */
 .card-box {
   background-color: #16161a;
   border: 1px solid #2e2e36;
@@ -41,7 +37,6 @@ a:hover {
   margin-bottom: 16px;
 }
 
-/* Заголовки и тексты в шапке */
 .site-subtitle {
   margin: 0 0 4px 0;
   font-size: 13px;
@@ -55,7 +50,6 @@ a:hover {
   color: #ffffff;
 }
 
-/* Единая навигация на flex (переносится на узких экранах) */
 .nav-list {
   display: flex;
   flex-wrap: wrap;
@@ -81,7 +75,6 @@ a:hover {
   color: #ffffff;
 }
 
-/* Выделение текущей открытой страницы в навигации */
 .nav-link.active {
   background-color: #2563eb;
   border-color: #3b82f6;
@@ -89,7 +82,6 @@ a:hover {
   font-weight: bold;
 }
 
-/* Панель закладок внутри информационных страниц (Раздел 1, Раздел 2...) */
 .bookmarks-bar {
   display: flex;
   flex-wrap: wrap;
@@ -101,7 +93,6 @@ a:hover {
   border-radius: 4px;
 }
 
-/* Разделитель между разделами страницы */
 .section-block {
   margin-bottom: 28px;
   padding-bottom: 24px;
@@ -114,7 +105,6 @@ a:hover {
   border-bottom: none;
 }
 
-/* Изображения на информационных страницах */
 .hero-image {
   width: 100%;
   max-height: 380px;
@@ -139,7 +129,6 @@ a:hover {
   margin-top: 6px;
 }
 
-/* Таблица тарифов (замена устаревших HTML-атрибутов border="1" и width="600") */
 .cars-table {
   width: 100%;
   border-collapse: collapse;
@@ -168,7 +157,6 @@ a:hover {
   display: block;
 }
 
-/* Сетка повторяющихся карточек каталога (#node_for_insert) */
 #node_for_insert {
   display: flex;
   flex-wrap: wrap;
@@ -225,7 +213,6 @@ a:hover {
   font-size: 14px;
 }
 
-/* Сетка карточек участников образовательной программы (#people-list) */
 #people-list {
   display: flex;
   flex-wrap: wrap;
@@ -280,7 +267,7 @@ a:hover {
   font-size: 14px;
 }
 
-/* Элементы формы заказа */
+
 .form-group {
   margin-bottom: 16px;
 }
@@ -338,7 +325,6 @@ a:hover {
   color: #ffffff;
 }
 
-/* Подвал сайта */
 .footer-content {
   display: flex;
   flex-wrap: wrap;
@@ -355,7 +341,6 @@ a:hover {
   gap: 16px;
 }
 
-/* Адаптация под планшеты (до 900px) */
 @media (max-width: 900px) {
   .catalog-card,
   .person-card {
@@ -363,7 +348,6 @@ a:hover {
   }
 }
 
-/* Адаптация под смартфоны (до 600px) */
 @media (max-width: 600px) {
   .container {
     padding: 8px;
@@ -380,6 +364,6 @@ a:hover {
 
   .cars-table {
     display: block;
-    overflow-x: auto; /* Чтобы таблица прокручивалась на узком экране и не ломала страницу */
+    overflow-x: auto; 
   }
 }
